@@ -1,0 +1,135 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fce4ec;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.main-container {
+    width: 650px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #ad1457;
+    text-align: center;
+}
+
+.styled-select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #f8bbd0;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.input-section input,
+.m-cell {
+    padding: 10px;
+    border: 1px solid #f8bbd0;
+    border-radius: 4px;
+    margin: 5px;
+    outline: none;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.matrix-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.matrix-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+    color: #ad1457;
+}
+
+.m-cell {
+    width: 50px;
+    text-align: center;
+}
+
+.pink-btn {
+    background-color: #f06292;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.pink-btn:hover {
+    background-color: #ec407a;
+}
+
+.results-layout {
+    margin-top: 20px;
+    border-top: 2px solid #f8bbd0;
+    padding-top: 20px;
+}
+
+.matrix-display-table,
+.result-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+.matrix-display-table td,
+.result-table td,
+.result-table th {
+    border: 1px solid #fce4ec;
+    padding: 8px;
+    text-align: center;
+}
+
+.result-table th {
+    background-color: #fce4ec;
+    color: #ad1457;
+}
+
+.dashed-hr {
+    border: none;
+    border-top: 1px dashed #f8bbd0;
+    margin: 15px 0;
+}
+
+.final-sol {
+    background: #fff1f3;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    color: #ad1457;
+    font-weight: bold;
+}
+
+/* إخفاء الأسهم في متصفحات Chrome, Safari, Edge, and Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* إخفاء الأسهم في متصفح Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}

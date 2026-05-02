@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Advanced Numerical Solver</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  </head>
+
+  <body>
+    <div class="main-container">
+      <h2>Numerical Analysis Solver</h2>
+
+      <select id="methodSelect" class="styled-select">
+        <optgroup label="Root Finding">
+          <option value="bisection">Bisection</option>
+          <option value="falsePosition">False Position</option>
+          <option value="fixedPoint">Fixed-point</option>
+          <option value="newton">Newton-Raphson</option>
+          <option value="secant">Secant</option>
+        </optgroup>
+        <optgroup label="Linear Systems">
+          <option value="gaussElimination">Gauss Elimination</option>
+          <option value="lu">LU Decomposition</option>
+          <option value="cramer">Cramer's rule</option>
+          <option value="gaussJordan">Gauss Jordan</option>
+        </optgroup>
+      </select>
+
+      <div id="normalInputs" class="input-section">
+        <input type="text" id="eq" placeholder="Equation F(X)" />
+        <div class="row">
+          <input type="number" id="v1" placeholder="Xl" />
+          <input type="number" id="v2" placeholder="Xu" />
+          <input type="number" id="eps" placeholder="Error" step="0.001" />
+        </div>
+      </div>
+
+      <div id="matrixInputArea" style="display: none" class="matrix-layout">
+        <div class="matrix-row">
+          <input type="number" class="m-cell m11" /> X₁ +
+          <input type="number" class="m-cell m12" /> X₂ +
+          <input type="number" class="m-cell m13" /> X₃ =
+          <input type="number" class="m-cell b1" />
+        </div>
+        <div class="matrix-row">
+          <input type="number" class="m-cell m21" /> X₁ +
+          <input type="number" class="m-cell m22" /> X₂ +
+          <input type="number" class="m-cell m23" /> X₃ =
+          <input type="number" class="m-cell b2" />
+        </div>
+        <div class="matrix-row">
+          <input type="number" class="m-cell m31" /> X₁ +
+          <input type="number" class="m-cell m32" /> X₂ +
+          <input type="number" class="m-cell m33" /> X₃ =
+          <input type="number" class="m-cell b3" />
+        </div>
+      </div>
+
+      <button id="runBtn" class="pink-btn">Calculate</button>
+
+      <div id="resultArea" style="display: none" class="results-layout">
+        <div id="matrixStepsArea"></div>
+        <div id="finalSolutionArea" class="final-sol"></div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
